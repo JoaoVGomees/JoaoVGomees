@@ -1,7 +1,7 @@
 <h1 align="center">João Vitor</h1>
 
 <p align="center">
-  Desenvolvedor Back End · Java · C#
+  Software Engineer at Vockan · Java · Spring Boot · C#
 </p>
 
 ---
@@ -12,7 +12,8 @@
 
 ## Sobre
 
-- Desenvolvedor back end com foco em Java/Spring Boot e C#/ASP.NET Core
+- Estagiário de Desenvolvimento Back-End na Vockan, trabalhando com Java e Spring Boot em um ERP
+- Nos projetos pessoais, também uso C#/ASP.NET Core, Docker e React
 - Gosto de aprender na prática, construindo APIs e projetos completos
 - Cursando Engenharia de Software na UFBRA (previsão: 2030)
 - Graduado em Análise e Desenvolvimento de Sistemas pela Universidade Sumaré
@@ -38,11 +39,10 @@
 
 ## Projetos em destaque
 
-- [Desafio Itaú](https://github.com/JoaoVGomees/desafio-backend-itau) – API REST em Java com Spring, seguindo os requisitos propostos pelo Itaú.
-- [Gerenciador de Ordens de Serviço](https://github.com/carlitos9087/Gerenciador-De-Ordens-De-Servico) – API desenvolvida como projeto final do curso no Senac.
-- [API AnimeLink](https://github.com/JoaoVGomees/APICompleta) – Back end do AnimeLink, projeto final do curso técnico.
-- [Weather Page](https://weatherpageapi.vercel.app/) – Plataforma para consultar o clima da sua cidade.
-- [Bikcraft](https://joaovgomees.github.io/bikcraft/) – Página de aluguel de bicicletas elétricas (back end em desenvolvimento).
+- [GestaoOsAPI](https://github.com/JoaoVGomees/Gerenciador-De-Ordens-De-Servico) – API de ordens de serviço em C#/.NET 8 com Oracle, JWT, Docker e deploy automático em VPS. [Ver Swagger](https://vps67218.publiccloud.com.br/swagger)
+- [Desafio Itaú](https://github.com/JoaoVGomees/desafio-backend-itau) – API de transações e estatísticas em Java e Spring Boot, com testes automatizados.
+- [Portfólio](https://github.com/JoaoVGomees/portfolio-react) – Site em React e TailwindCSS, com tema claro/escuro e versão em inglês. [Ver site](https://joaovgomes.com.br/)
+- [WhatsApp AI Bot](https://github.com/JoaoVGomees/whatsapp-claude-bot) – Bot em Java e Spring Boot integrado ao Gemini e à Evolution API.
 
 ## Contato
 
