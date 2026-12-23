@@ -39,7 +39,7 @@
 
 ## Projetos em destaque
 
-- [GestaoOsAPI](https://github.com/JoaoVGomees/Gerenciador-De-Ordens-De-Servico) – API de ordens de serviço em C#/.NET 8 com Oracle, JWT, Docker e deploy automático em VPS. [Ver Swagger](https://vps67218.publiccloud.com.br/swagger)
+- [GestaoOsAPI](https://github.com/JoaoVGomees/Gerenciador-De-Ordens-De-Servico) – API de ordens de serviço em C#/.NET 8 com Oracle, JWT, Docker e deploy automático em VPS. [Ver sistema](https://os.joaovgomes.com.br) | [Ver Swagger](https://api-os.joaovgomes.com.br/swagger) | [Front-end](https://github.com/JoaoVGomees/gerenciador-de-ordens-de-servico-front)
 - [Desafio Itaú](https://github.com/JoaoVGomees/desafio-backend-itau) – API de transações e estatísticas em Java e Spring Boot, com testes automatizados.
 - [Portfólio](https://github.com/JoaoVGomees/portfolio-react) – Site em React e TailwindCSS, com tema claro/escuro e versão em inglês. [Ver site](https://joaovgomes.com.br/)
 - [WhatsApp AI Bot](https://github.com/JoaoVGomees/whatsapp-claude-bot) – Bot em Java e Spring Boot integrado ao Gemini e à Evolution API.
